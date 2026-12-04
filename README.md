@@ -1,11 +1,12 @@
-## hey, i'm marko
+### hey, i'm marko 👋
 
-erp software dev near frankfurt with 2yoe spanning full-lifecycle projects, database and server migrations, and crm development and integrations.
+software developer near frankfurt with ~2 yoe in full-lifecycle projects, database & server migrations, and enterprise api integrations.
 
-## useful open source tools i've built
-- [Scatterboard](https://github.com/markoshaq/scatterboard): local infinite-canvas planning board; notes, to-dos, tables, drawings, embeds and nested boards
-- [OpenBGR](https://github.com/markoshaq/OpenBGR): offline background removal for macOS/Windows/Linux; multi-tab workspace, batch processing, right-click integration, headless CLI
-- [AltTabExcluder](https://github.com/markoshaq/AltTabExcluder): Windows tray utility that hides windows from Alt+Tab by toggling Win32 styles
+### useful open-source tools i've built
+- **Scatterboard**: local-first infinite-canvas planning board with WebSocket & MCP agent integration (TypeScript, SQLite)
+- **OpenBGR**: privacy-first offline background remover powered by BiRefNet; zero telemetry, batch & animated GIF/WebP processing, headless CLI (macOS/Windows/Linux)
+- **AltTabExcluder**: lightweight Windows tray utility manipulating Win32 window styles to declutter Alt+Tab (.NET 8, C#)
 
-## contact
-markoshaq@gmail.com or [LinkedIn](https://www.linkedin.com/in/markosekuljica)
+### contact
+- Email: markoshaq@gmail.com
+- LinkedIn: [linkedin.com/in/markosekuljica](https://www.linkedin.com/in/markosekuljica)
