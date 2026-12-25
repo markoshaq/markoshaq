@@ -1,17 +1,17 @@
 ### hey, i'm marko 👋
 
-software developer near frankfurt with ~2 yoe in full-lifecycle projects, database & server migrations, and enterprise api integrations.
+software developer near frankfurt. i mostly work in .net, typescript, and python. for the last couple of years i've worked on projects from database schema to deployment, moved databases and servers, and integrated enterprise apis.
 
-### useful open-source tools i've built
+### things i've built
 
-**[MCBMreader](https://github.com/markoshaq/MCBMreader)** ([live demo](https://markoshaq.github.io/MCBMreader/)): offline comic and manga reader web app. reads cbz, cbr, rar, 7z, tar, pdf, and epub entirely in the browser, installs as a PWA, files never leave your device. vanilla JS, no build step.
+**[MCBMreader](https://github.com/markoshaq/MCBMreader)** is an offline comic and manga reader for the browser. it opens cbz, cbr, rar, 7z, tar, pdf, and epub locally, installs as a pwa, and never uploads files. plain js, no build step. there is a [live demo](https://markoshaq.github.io/MCBMreader/).
 
-**[MCBMupscaler](https://github.com/markoshaq/MCBMupscaler)**: companion CLI that upscales every page of a comic archive 4x with an illustration model. CUDA, ROCm, MPS, or CPU. resumable runs, folder batches.
+**[MCBMupscaler](https://github.com/markoshaq/MCBMupscaler)** is the companion cli. it upscales every page in a comic archive 4x with an illustration model. it runs on cuda, rocm, xpu, apple silicon, directml, or cpu. you can resume interrupted runs or process whole folders in one batch.
 
-- **[Scatterboard](https://github.com/markoshaq/Scatterboard)**: infinite-canvas planning board with WebSocket + MCP agent hooks (TS, SQLite)
-- **[OpenBGR](https://github.com/markoshaq/OpenBGR)**: offline background remover (BiRefNet) for images, GIFs, and WebP
-- **[AltTabExcluder](https://github.com/markoshaq/AltTabExcluder)**: Windows tray utility that declutters the Alt+Tab menu (Win32, .NET 8)
+- **[Scatterboard](https://github.com/markoshaq/Scatterboard)**: local-first infinite canvas for planning, with websocket support and mcp hooks for agents.
+- **[OpenBGR](https://github.com/markoshaq/OpenBGR)**: offline background removal for images, gifs, and webp using BiRefNet. it handles batches and integrates into the right-click menu.
+- **[AltTabExcluder](https://github.com/markoshaq/AltTabExcluder)**: small windows tray utility for keeping selected windows out of alt+tab. winforms on .net 8.
 
 ### contact
-- Email: markoshaq@gmail.com
-- LinkedIn: [linkedin.com/in/markosekuljica](https://www.linkedin.com/in/markosekuljica)
+- email: markoshaq@gmail.com
+- linkedin: [linkedin.com/in/markosekuljica](https://www.linkedin.com/in/markosekuljica)
